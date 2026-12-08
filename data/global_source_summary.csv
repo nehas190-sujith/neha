@@ -2,6 +2,7 @@
 EMA,European Union / EEA,Current,27
 EMA,European Union / EEA,Discontinued,5
 EMA,European Union / EEA,Resolved,54
+EMA,European Union / EEA,Unknown,1
 FDA,United States,Anticipated Discontinuation,422
 FDA,United States,Current,1112
 FDA,United States,Resolved,59
@@ -10,7 +11,7 @@ Health Canada,Canada,Avoided,693
 Health Canada,Canada,Current,1780
 Health Canada,Canada,Discontinued,3494
 Health Canada,Canada,Resolved,23688
-TGA,Australia,Anticipated,83
-TGA,Australia,Current,470
-TGA,Australia,Discontinued,303
-TGA,Australia,Resolved,9887
+TGA,Australia,Anticipated,82
+TGA,Australia,Current,473
+TGA,Australia,Discontinued,305
+TGA,Australia,Resolved,9889

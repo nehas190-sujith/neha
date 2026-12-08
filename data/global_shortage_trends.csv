@@ -1,512 +1,513 @@
 ﻿month,regulator,country_region,new_shortage_reports,average_duration_days,resolved_shortages
-0008-08-01,Health Canada,Canada,1,737157.0,0
+0008-08-01,Health Canada,Canada,1,737158.0,0
 2002-01-01,Health Canada,Canada,1,5685.0,0
-2003-01-01,TGA,Australia,1,8741.0,0
-2003-03-01,Health Canada,Canada,1,8680.0,0
-2004-01-01,Health Canada,Canada,1,8370.0,0
+2003-01-01,TGA,Australia,1,8742.0,0
+2003-03-01,Health Canada,Canada,1,8681.0,0
+2004-01-01,Health Canada,Canada,1,8371.0,0
 2006-07-01,Health Canada,Canada,1,4456.0,0
-2007-05-01,Health Canada,Canada,1,7154.0,0
-2008-01-01,Health Canada,Canada,2,6907.5,0
-2008-03-01,Health Canada,Canada,1,6837.0,0
-2009-01-01,Health Canada,Canada,1,6549.0,0
-2009-11-01,Health Canada,Canada,1,6220.0,0
+2007-05-01,Health Canada,Canada,1,7155.0,0
+2008-01-01,Health Canada,Canada,2,6908.5,0
+2008-03-01,Health Canada,Canada,1,6838.0,0
+2009-01-01,Health Canada,Canada,1,6550.0,0
+2009-11-01,Health Canada,Canada,1,6221.0,0
 2010-01-01,Health Canada,Canada,1,3126.0,0
-2011-04-01,Health Canada,Canada,4,5714.8,0
-2011-06-01,Health Canada,Canada,2,5649.5,0
-2011-08-01,Health Canada,Canada,2,5594.5,0
-2011-11-01,Health Canada,Canada,1,5486.0,0
-2011-12-01,Health Canada,Canada,1,5471.0,0
-2012-01-01,FDA,United States,24,5454.0,0
-2012-01-01,Health Canada,Canada,1,5444.0,0
-2012-02-01,FDA,United States,53,5402.0,0
-2012-02-01,Health Canada,Canada,6,5396.3,0
-2012-03-01,Health Canada,Canada,5,4404.4,0
-2012-05-01,Health Canada,Canada,2,5304.0,0
-2012-06-01,Health Canada,Canada,1,5290.0,0
-2012-07-01,Health Canada,Canada,1,5261.0,0
-2012-08-01,Health Canada,Canada,2,5224.0,0
-2012-09-01,Health Canada,Canada,1,5208.0,0
-2012-10-01,Health Canada,Canada,1,5178.0,0
-2012-12-01,Health Canada,Canada,2,5089.0,0
-2013-01-01,Health Canada,Canada,1,5088.0,0
-2013-01-01,TGA,Australia,1,5088.0,0
-2013-03-01,Health Canada,Canada,3,3843.3,0
-2013-05-01,Health Canada,Canada,4,3364.5,0
-2013-06-01,Health Canada,Canada,6,3835.2,0
+2011-04-01,Health Canada,Canada,4,5715.8,0
+2011-06-01,Health Canada,Canada,2,5650.5,0
+2011-08-01,Health Canada,Canada,2,5595.5,0
+2011-11-01,Health Canada,Canada,1,5487.0,0
+2011-12-01,Health Canada,Canada,1,5472.0,0
+2012-01-01,FDA,United States,24,5455.0,0
+2012-01-01,Health Canada,Canada,1,5445.0,0
+2012-02-01,FDA,United States,53,5403.0,0
+2012-02-01,Health Canada,Canada,6,5397.3,0
+2012-03-01,Health Canada,Canada,5,4405.0,0
+2012-05-01,Health Canada,Canada,2,5305.0,0
+2012-06-01,Health Canada,Canada,1,5291.0,0
+2012-07-01,Health Canada,Canada,1,5262.0,0
+2012-08-01,Health Canada,Canada,2,5225.0,0
+2012-09-01,Health Canada,Canada,1,5209.0,0
+2012-10-01,Health Canada,Canada,1,5179.0,0
+2012-12-01,Health Canada,Canada,2,5090.0,0
+2013-01-01,Health Canada,Canada,1,5089.0,0
+2013-01-01,TGA,Australia,1,5089.0,0
+2013-03-01,Health Canada,Canada,3,3844.0,0
+2013-05-01,Health Canada,Canada,4,3365.0,0
+2013-06-01,Health Canada,Canada,6,3835.8,0
 2013-07-01,Health Canada,Canada,1,2444.0,0
-2013-08-01,Health Canada,Canada,1,4851.0,0
-2013-09-01,Health Canada,Canada,1,4829.0,0
-2013-10-01,Health Canada,Canada,4,4795.2,0
-2013-10-01,TGA,Australia,1,4815.0,0
+2013-08-01,Health Canada,Canada,1,4852.0,0
+2013-09-01,Health Canada,Canada,1,4830.0,0
+2013-10-01,Health Canada,Canada,4,4796.2,0
+2013-10-01,TGA,Australia,1,4816.0,0
 2013-11-01,EMA,European Union / EEA,2,1369.0,0
-2013-12-01,EMA,European Union / EEA,1,4735.0,0
-2013-12-01,Health Canada,Canada,6,4748.5,0
-2014-01-01,Health Canada,Canada,6,2357.5,3
+2013-12-01,EMA,European Union / EEA,1,4736.0,0
+2013-12-01,Health Canada,Canada,6,4749.5,0
+2014-01-01,Health Canada,Canada,6,2358.0,3
 2014-02-01,EMA,European Union / EEA,1,77.0,0
-2014-03-01,Health Canada,Canada,7,3593.3,0
+2014-03-01,Health Canada,Canada,7,3593.7,0
 2014-04-01,EMA,European Union / EEA,1,339.0,0
-2014-04-01,Health Canada,Canada,26,4303.8,0
+2014-04-01,Health Canada,Canada,26,4304.7,0
 2014-05-01,EMA,European Union / EEA,0,,1
-2014-05-01,Health Canada,Canada,4,3870.8,0
-2014-05-01,TGA,Australia,1,4581.0,0
+2014-05-01,Health Canada,Canada,4,3871.5,0
+2014-05-01,TGA,Australia,1,4582.0,0
 2014-06-01,Health Canada,Canada,1,1273.0,0
-2014-06-01,TGA,Australia,1,4554.0,0
-2014-07-01,Health Canada,Canada,5,3925.4,0
-2014-07-01,TGA,Australia,1,4522.0,1
-2014-08-01,Health Canada,Canada,2,3091.0,0
-2014-09-01,Health Canada,Canada,3,2340.3,0
-2014-09-01,TGA,Australia,2,4466.5,0
+2014-06-01,TGA,Australia,1,4555.0,0
+2014-07-01,Health Canada,Canada,5,3926.2,0
+2014-07-01,TGA,Australia,1,4523.0,1
+2014-08-01,Health Canada,Canada,2,3091.5,0
+2014-09-01,Health Canada,Canada,3,2340.7,0
+2014-09-01,TGA,Australia,2,4467.5,0
 2014-10-01,EMA,European Union / EEA,1,195.0,0
-2014-10-01,Health Canada,Canada,59,3021.0,0
-2014-10-01,TGA,Australia,2,4420.5,0
+2014-10-01,Health Canada,Canada,59,3021.5,0
+2014-10-01,TGA,Australia,2,4421.5,0
 2014-11-01,Health Canada,Canada,7,1219.4,0
-2014-11-01,TGA,Australia,3,4407.0,0
-2014-12-01,Health Canada,Canada,3,4173.7,0
-2014-12-01,TGA,Australia,4,4363.8,0
-2015-01-01,Health Canada,Canada,7,3299.7,0
-2015-01-01,TGA,Australia,3,4347.3,0
-2015-02-01,FDA,United States,6,4311.0,0
+2014-11-01,TGA,Australia,3,4408.0,0
+2014-12-01,Health Canada,Canada,3,4174.3,0
+2014-12-01,TGA,Australia,4,4364.8,0
+2015-01-01,Health Canada,Canada,7,3300.4,0
+2015-01-01,TGA,Australia,3,4348.3,0
+2015-02-01,FDA,United States,6,4312.0,0
 2015-02-01,Health Canada,Canada,3,929.3,0
-2015-02-01,TGA,Australia,11,4304.6,0
+2015-02-01,TGA,Australia,11,4305.6,0
 2015-03-01,EMA,European Union / EEA,1,178.0,1
-2015-03-01,Health Canada,Canada,2,2579.5,0
-2015-03-01,TGA,Australia,6,4273.8,0
+2015-03-01,Health Canada,Canada,2,2580.0,0
+2015-03-01,TGA,Australia,6,4274.8,0
 2015-04-01,EMA,European Union / EEA,0,,1
-2015-04-01,Health Canada,Canada,7,2785.9,0
-2015-04-01,TGA,Australia,6,4249.3,0
+2015-04-01,Health Canada,Canada,7,2786.4,0
+2015-04-01,TGA,Australia,6,4250.3,0
 2015-05-01,EMA,European Union / EEA,1,1630.0,0
-2015-05-01,Health Canada,Canada,4,2758.0,0
-2015-05-01,TGA,Australia,3,4221.7,0
-2015-06-01,Health Canada,Canada,4,2131.2,1
-2015-06-01,TGA,Australia,5,4188.2,0
-2015-07-01,Health Canada,Canada,12,2104.7,0
-2015-07-01,TGA,Australia,6,4160.8,0
-2015-08-01,Health Canada,Canada,5,2498.4,0
-2015-08-01,TGA,Australia,2,4131.5,0
+2015-05-01,Health Canada,Canada,4,2758.5,0
+2015-05-01,TGA,Australia,3,4222.7,0
+2015-06-01,Health Canada,Canada,4,2131.5,1
+2015-06-01,TGA,Australia,5,4189.2,0
+2015-07-01,Health Canada,Canada,12,2104.9,0
+2015-07-01,TGA,Australia,6,4161.8,0
+2015-08-01,Health Canada,Canada,5,2498.8,0
+2015-08-01,TGA,Australia,2,4132.5,0
 2015-09-01,EMA,European Union / EEA,1,699.0,1
-2015-09-01,Health Canada,Canada,10,1955.5,0
-2015-09-01,TGA,Australia,4,4093.2,0
-2015-10-01,Health Canada,Canada,17,1229.9,0
-2015-10-01,TGA,Australia,4,4066.8,0
-2015-11-01,Health Canada,Canada,7,1475.7,1
-2015-11-01,TGA,Australia,8,4032.4,0
-2015-12-01,EMA,European Union / EEA,1,4024.0,0
-2015-12-01,Health Canada,Canada,2,2557.5,0
-2015-12-01,TGA,Australia,4,3994.0,0
-2016-01-01,Health Canada,Canada,18,2029.2,0
-2016-01-01,TGA,Australia,12,3974.9,0
-2016-02-01,FDA,United States,12,3960.0,0
-2016-02-01,Health Canada,Canada,24,2222.1,0
-2016-02-01,TGA,Australia,6,3944.5,0
-2016-03-01,FDA,United States,3,3911.0,0
-2016-03-01,Health Canada,Canada,9,952.4,0
-2016-03-01,TGA,Australia,8,3916.8,0
-2016-04-01,Health Canada,Canada,53,3322.4,0
-2016-04-01,TGA,Australia,3,3881.3,0
+2015-09-01,Health Canada,Canada,10,1955.8,0
+2015-09-01,TGA,Australia,4,4094.2,0
+2015-10-01,Health Canada,Canada,17,1230.1,0
+2015-10-01,TGA,Australia,4,4067.8,0
+2015-11-01,Health Canada,Canada,7,1475.9,1
+2015-11-01,TGA,Australia,8,4033.4,0
+2015-12-01,EMA,European Union / EEA,1,4025.0,0
+2015-12-01,Health Canada,Canada,2,2558.0,0
+2015-12-01,TGA,Australia,4,3995.0,0
+2016-01-01,Health Canada,Canada,18,2029.6,0
+2016-01-01,TGA,Australia,12,3975.9,0
+2016-02-01,FDA,United States,12,3961.0,0
+2016-02-01,Health Canada,Canada,24,2222.5,0
+2016-02-01,TGA,Australia,6,3945.5,0
+2016-03-01,FDA,United States,3,3912.0,0
+2016-03-01,Health Canada,Canada,9,952.6,0
+2016-03-01,TGA,Australia,8,3917.8,0
+2016-04-01,Health Canada,Canada,53,3323.2,0
+2016-04-01,TGA,Australia,3,3882.3,0
 2016-05-01,EMA,European Union / EEA,1,123.0,0
-2016-05-01,Health Canada,Canada,13,2021.8,1
-2016-05-01,TGA,Australia,3,3848.3,0
+2016-05-01,Health Canada,Canada,13,2022.3,1
+2016-05-01,TGA,Australia,3,3849.3,0
 2016-06-01,EMA,European Union / EEA,0,,1
-2016-06-01,Health Canada,Canada,14,1970.9,0
-2016-06-01,TGA,Australia,10,3815.6,0
-2016-07-01,Health Canada,Canada,14,1485.4,0
-2016-07-01,TGA,Australia,6,3798.8,0
-2016-08-01,Health Canada,Canada,10,2310.8,0
-2016-08-01,TGA,Australia,8,3763.0,0
+2016-06-01,Health Canada,Canada,14,1971.2,0
+2016-06-01,TGA,Australia,10,3816.6,0
+2016-07-01,Health Canada,Canada,14,1485.6,0
+2016-07-01,TGA,Australia,6,3799.8,0
+2016-08-01,Health Canada,Canada,10,2311.3,0
+2016-08-01,TGA,Australia,8,3764.0,0
 2016-09-01,EMA,European Union / EEA,0,,1
-2016-09-01,Health Canada,Canada,52,1156.8,0
-2016-09-01,TGA,Australia,11,3730.2,0
-2016-10-01,FDA,United States,12,3706.0,0
-2016-10-01,Health Canada,Canada,24,1675.4,2
-2016-10-01,TGA,Australia,11,3699.7,0
-2016-11-01,Health Canada,Canada,43,826.6,0
-2016-11-01,TGA,Australia,7,3665.6,0
-2016-12-01,Health Canada,Canada,41,1479.1,0
-2016-12-01,TGA,Australia,8,3638.1,0
-2017-01-01,Health Canada,Canada,45,589.2,1
-2017-01-01,TGA,Australia,7,3610.3,0
+2016-09-01,Health Canada,Canada,52,1157.0,0
+2016-09-01,TGA,Australia,11,3731.2,0
+2016-10-01,FDA,United States,12,3707.0,0
+2016-10-01,Health Canada,Canada,24,1675.8,2
+2016-10-01,TGA,Australia,11,3700.7,0
+2016-11-01,Health Canada,Canada,43,826.7,0
+2016-11-01,TGA,Australia,7,3666.6,0
+2016-12-01,Health Canada,Canada,41,1479.3,0
+2016-12-01,TGA,Australia,8,3639.1,0
+2017-01-01,Health Canada,Canada,45,589.4,1
+2017-01-01,TGA,Australia,7,3611.3,0
 2017-02-01,EMA,European Union / EEA,1,2091.0,0
-2017-02-01,Health Canada,Canada,74,470.6,0
-2017-02-01,TGA,Australia,7,3581.1,0
+2017-02-01,Health Canada,Canada,74,470.7,0
+2017-02-01,TGA,Australia,7,3582.1,0
 2017-03-01,EMA,European Union / EEA,1,2391.0,0
-2017-03-01,FDA,United States,6,3568.0,0
-2017-03-01,Health Canada,Canada,462,1125.1,114
-2017-03-01,TGA,Australia,7,3547.9,0
-2017-04-01,Health Canada,Canada,370,1134.9,148
-2017-04-01,TGA,Australia,10,3514.9,0
-2017-05-01,Health Canada,Canada,282,774.6,182
-2017-05-01,TGA,Australia,7,3490.9,0
-2017-06-01,Health Canada,Canada,279,910.5,145
-2017-06-01,TGA,Australia,8,3458.2,0
+2017-03-01,FDA,United States,6,3569.0,0
+2017-03-01,Health Canada,Canada,462,1125.4,114
+2017-03-01,TGA,Australia,7,3548.9,0
+2017-04-01,Health Canada,Canada,370,1135.1,148
+2017-04-01,TGA,Australia,10,3515.9,0
+2017-05-01,Health Canada,Canada,282,774.8,182
+2017-05-01,TGA,Australia,7,3491.9,0
+2017-06-01,Health Canada,Canada,279,910.7,145
+2017-06-01,TGA,Australia,8,3459.2,0
 2017-07-01,EMA,European Union / EEA,2,329.5,0
-2017-07-01,FDA,United States,5,3423.0,0
-2017-07-01,Health Canada,Canada,354,765.2,227
-2017-07-01,TGA,Australia,11,3422.9,0
+2017-07-01,FDA,United States,5,3424.0,0
+2017-07-01,Health Canada,Canada,354,765.4,227
+2017-07-01,TGA,Australia,11,3423.9,0
 2017-08-01,EMA,European Union / EEA,0,,1
-2017-08-01,Health Canada,Canada,275,524.7,184
-2017-08-01,TGA,Australia,15,3399.5,0
-2017-09-01,Health Canada,Canada,350,504.6,238
-2017-09-01,TGA,Australia,23,3364.7,0
-2017-10-01,FDA,United States,37,3324.8,0
-2017-10-01,Health Canada,Canada,281,661.4,251
-2017-10-01,TGA,Australia,18,3335.3,1
-2017-11-01,FDA,United States,46,3318.1,0
-2017-11-01,Health Canada,Canada,278,521.3,198
-2017-11-01,TGA,Australia,10,3301.2,0
+2017-08-01,Health Canada,Canada,275,524.8,184
+2017-08-01,TGA,Australia,15,3400.5,0
+2017-09-01,Health Canada,Canada,350,504.7,238
+2017-09-01,TGA,Australia,23,3365.7,0
+2017-10-01,FDA,United States,37,3325.8,0
+2017-10-01,Health Canada,Canada,281,661.6,251
+2017-10-01,TGA,Australia,18,3336.3,1
+2017-11-01,FDA,United States,46,3319.1,0
+2017-11-01,Health Canada,Canada,278,521.4,198
+2017-11-01,TGA,Australia,10,3302.2,0
 2017-12-01,FDA,United States,6,3213.0,0
-2017-12-01,Health Canada,Canada,276,510.9,206
-2017-12-01,TGA,Australia,16,3281.0,0
+2017-12-01,Health Canada,Canada,276,511.1,206
+2017-12-01,TGA,Australia,16,3282.0,0
 2018-01-01,FDA,United States,6,3164.0,0
-2018-01-01,Health Canada,Canada,343,652.9,177
-2018-01-01,TGA,Australia,18,3243.9,0
-2018-02-01,FDA,United States,87,3212.0,0
-2018-02-01,Health Canada,Canada,289,863.0,272
-2018-02-01,TGA,Australia,21,3210.1,0
+2018-01-01,Health Canada,Canada,343,653.0,177
+2018-01-01,TGA,Australia,18,3244.9,0
+2018-02-01,FDA,United States,87,3213.0,0
+2018-02-01,Health Canada,Canada,289,863.3,272
+2018-02-01,TGA,Australia,21,3211.1,0
 2018-03-01,EMA,European Union / EEA,0,,1
-2018-03-01,FDA,United States,63,3180.3,0
-2018-03-01,Health Canada,Canada,300,583.9,222
-2018-03-01,TGA,Australia,15,3188.7,0
-2018-04-01,Health Canada,Canada,244,695.8,291
-2018-04-01,TGA,Australia,20,3161.3,0
-2018-05-01,FDA,United States,4,3140.0,0
-2018-05-01,Health Canada,Canada,281,651.6,264
-2018-05-01,TGA,Australia,18,3124.3,0
-2018-06-01,FDA,United States,17,3101.8,0
-2018-06-01,Health Canada,Canada,201,1291.4,228
-2018-06-01,TGA,Australia,20,3096.4,8
-2018-07-01,FDA,United States,1,3068.0,0
-2018-07-01,Health Canada,Canada,421,1068.9,278
-2018-07-01,TGA,Australia,25,3065.1,2
+2018-03-01,FDA,United States,63,3181.3,0
+2018-03-01,Health Canada,Canada,300,584.0,222
+2018-03-01,TGA,Australia,15,3189.7,0
+2018-04-01,Health Canada,Canada,244,696.0,291
+2018-04-01,TGA,Australia,20,3162.3,0
+2018-05-01,FDA,United States,4,3141.0,0
+2018-05-01,Health Canada,Canada,281,651.7,264
+2018-05-01,TGA,Australia,18,3125.3,0
+2018-06-01,FDA,United States,17,3102.8,0
+2018-06-01,Health Canada,Canada,201,1291.7,228
+2018-06-01,TGA,Australia,20,3097.4,8
+2018-07-01,FDA,United States,1,3069.0,0
+2018-07-01,Health Canada,Canada,421,1069.2,278
+2018-07-01,TGA,Australia,25,3066.1,2
 2018-08-01,EMA,European Union / EEA,1,689.0,0
-2018-08-01,Health Canada,Canada,228,942.6,239
-2018-08-01,TGA,Australia,15,3037.9,0
+2018-08-01,Health Canada,Canada,228,942.9,239
+2018-08-01,TGA,Australia,15,3038.9,0
 2018-09-01,EMA,European Union / EEA,0,,1
-2018-09-01,FDA,United States,7,3015.0,0
-2018-09-01,Health Canada,Canada,311,1378.5,183
-2018-09-01,TGA,Australia,16,3003.1,1
+2018-09-01,FDA,United States,7,3016.0,0
+2018-09-01,Health Canada,Canada,311,1378.9,183
+2018-09-01,TGA,Australia,16,3004.1,1
 2018-10-01,EMA,European Union / EEA,0,,1
-2018-10-01,Health Canada,Canada,297,871.0,221
-2018-10-01,TGA,Australia,21,2966.8,0
-2018-11-01,Health Canada,Canada,271,612.1,191
-2018-11-01,TGA,Australia,17,2940.8,1
-2018-12-01,FDA,United States,1,2923.0,0
-2018-12-01,Health Canada,Canada,260,952.4,187
-2018-12-01,TGA,Australia,42,2910.8,9
-2019-01-01,Health Canada,Canada,314,479.7,226
-2019-01-01,TGA,Australia,50,2877.5,12
-2019-02-01,FDA,United States,19,2859.0,0
-2019-02-01,Health Canada,Canada,264,673.2,223
-2019-02-01,TGA,Australia,80,2846.4,17
-2019-03-01,Health Canada,Canada,272,675.7,214
-2019-03-01,TGA,Australia,53,2767.4,15
-2019-04-01,Health Canada,Canada,258,612.4,198
-2019-04-01,TGA,Australia,84,2755.6,9
-2019-05-01,Health Canada,Canada,268,515.5,231
-2019-05-01,TGA,Australia,85,2721.2,39
-2019-06-01,Health Canada,Canada,283,487.6,186
-2019-06-01,TGA,Australia,74,2726.0,41
-2019-07-01,Health Canada,Canada,265,552.7,236
-2019-07-01,TGA,Australia,74,2697.5,37
-2019-08-01,Health Canada,Canada,234,560.3,184
-2019-08-01,TGA,Australia,86,2666.4,13
-2019-09-01,FDA,United States,1,2631.0,0
-2019-09-01,Health Canada,Canada,286,592.3,216
-2019-09-01,TGA,Australia,81,2635.6,25
-2019-10-01,Health Canada,Canada,312,578.8,207
-2019-10-01,TGA,Australia,75,2571.8,20
+2018-10-01,Health Canada,Canada,297,871.2,221
+2018-10-01,TGA,Australia,21,2967.8,0
+2018-11-01,Health Canada,Canada,271,612.2,191
+2018-11-01,TGA,Australia,17,2941.8,1
+2018-12-01,FDA,United States,1,2924.0,0
+2018-12-01,Health Canada,Canada,260,952.7,187
+2018-12-01,TGA,Australia,42,2911.8,9
+2019-01-01,Health Canada,Canada,314,479.8,226
+2019-01-01,TGA,Australia,50,2878.5,12
+2019-02-01,FDA,United States,19,2860.0,0
+2019-02-01,Health Canada,Canada,264,673.4,223
+2019-02-01,TGA,Australia,80,2847.4,17
+2019-03-01,Health Canada,Canada,272,675.9,214
+2019-03-01,TGA,Australia,53,2768.3,15
+2019-04-01,Health Canada,Canada,258,612.5,198
+2019-04-01,TGA,Australia,84,2756.6,9
+2019-05-01,Health Canada,Canada,268,515.7,231
+2019-05-01,TGA,Australia,85,2722.2,39
+2019-06-01,Health Canada,Canada,283,487.7,186
+2019-06-01,TGA,Australia,74,2727.0,41
+2019-07-01,Health Canada,Canada,265,552.8,236
+2019-07-01,TGA,Australia,74,2698.5,37
+2019-08-01,Health Canada,Canada,234,560.4,184
+2019-08-01,TGA,Australia,86,2667.4,13
+2019-09-01,FDA,United States,1,2632.0,0
+2019-09-01,Health Canada,Canada,286,592.5,216
+2019-09-01,TGA,Australia,81,2636.6,25
+2019-10-01,Health Canada,Canada,312,578.9,207
+2019-10-01,TGA,Australia,75,2572.8,20
 2019-11-01,EMA,European Union / EEA,0,,1
-2019-11-01,Health Canada,Canada,253,473.3,197
-2019-11-01,TGA,Australia,92,2576.4,30
-2019-12-01,Health Canada,Canada,209,467.2,175
-2019-12-01,TGA,Australia,101,2444.8,20
-2020-01-01,FDA,United States,4,2532.0,0
-2020-01-01,Health Canada,Canada,280,439.3,224
-2020-01-01,TGA,Australia,115,2489.1,26
-2020-02-01,Health Canada,Canada,198,536.5,214
-2020-02-01,TGA,Australia,71,2449.1,26
+2019-11-01,Health Canada,Canada,253,473.5,197
+2019-11-01,TGA,Australia,92,2577.4,30
+2019-12-01,Health Canada,Canada,209,467.4,175
+2019-12-01,TGA,Australia,101,2445.8,20
+2020-01-01,FDA,United States,4,2533.0,0
+2020-01-01,Health Canada,Canada,280,439.4,224
+2020-01-01,TGA,Australia,115,2490.1,26
+2020-02-01,Health Canada,Canada,198,536.6,214
+2020-02-01,TGA,Australia,71,2450.1,26
 2020-03-01,FDA,United States,1,2325.0,0
-2020-03-01,Health Canada,Canada,332,416.5,242
-2020-03-01,TGA,Australia,90,2453.3,15
-2020-04-01,FDA,United States,112,2434.9,0
-2020-04-01,Health Canada,Canada,345,342.9,310
-2020-04-01,TGA,Australia,92,2423.8,26
-2020-05-01,EMA,European Union / EEA,1,2411.0,0
-2020-05-01,Health Canada,Canada,212,623.0,290
-2020-05-01,TGA,Australia,116,2391.8,23
+2020-03-01,Health Canada,Canada,332,416.6,242
+2020-03-01,TGA,Australia,90,2454.3,15
+2020-04-01,FDA,United States,112,2435.9,0
+2020-04-01,Health Canada,Canada,345,343.1,310
+2020-04-01,TGA,Australia,92,2424.8,26
+2020-05-01,EMA,European Union / EEA,1,2412.0,0
+2020-05-01,Health Canada,Canada,212,623.3,290
+2020-05-01,TGA,Australia,116,2392.8,23
 2020-06-01,EMA,European Union / EEA,0,,1
-2020-06-01,Health Canada,Canada,345,1134.6,391
-2020-06-01,TGA,Australia,122,2362.9,33
-2020-07-01,Health Canada,Canada,269,535.4,238
-2020-07-01,TGA,Australia,85,2332.3,24
-2020-08-01,Health Canada,Canada,185,349.0,222
-2020-08-01,TGA,Australia,101,2300.8,19
-2020-09-01,Health Canada,Canada,217,269.5,211
-2020-09-01,TGA,Australia,113,2271.0,13
+2020-06-01,Health Canada,Canada,345,1135.1,391
+2020-06-01,TGA,Australia,122,2363.9,33
+2020-07-01,Health Canada,Canada,269,535.6,238
+2020-07-01,TGA,Australia,85,2333.3,24
+2020-08-01,Health Canada,Canada,185,349.1,222
+2020-08-01,TGA,Australia,101,2301.8,19
+2020-09-01,Health Canada,Canada,217,269.6,211
+2020-09-01,TGA,Australia,113,2272.0,13
 2020-10-01,Health Canada,Canada,239,324.7,189
-2020-10-01,TGA,Australia,115,2242.7,28
-2020-11-01,Health Canada,Canada,171,378.1,211
-2020-11-01,TGA,Australia,82,2182.9,12
+2020-10-01,TGA,Australia,115,2243.7,28
+2020-11-01,Health Canada,Canada,171,378.2,211
+2020-11-01,TGA,Australia,82,2183.9,12
 2020-12-01,EMA,European Union / EEA,1,843.0,0
-2020-12-01,FDA,United States,31,2183.5,0
-2020-12-01,Health Canada,Canada,158,430.0,168
-2020-12-01,TGA,Australia,114,2181.1,22
+2020-12-01,FDA,United States,31,2184.5,0
+2020-12-01,Health Canada,Canada,158,430.1,168
+2020-12-01,TGA,Australia,114,2182.1,22
 2021-01-01,EMA,European Union / EEA,1,32.0,0
-2021-01-01,Health Canada,Canada,263,166.8,213
-2021-01-01,TGA,Australia,67,2087.0,7
+2021-01-01,Health Canada,Canada,263,166.9,213
+2021-01-01,TGA,Australia,67,2088.0,7
 2021-02-01,EMA,European Union / EEA,1,34.0,0
-2021-02-01,FDA,United States,4,2119.0,0
-2021-02-01,Health Canada,Canada,198,514.1,231
-2021-02-01,TGA,Australia,91,2118.3,18
+2021-02-01,FDA,United States,4,2120.0,0
+2021-02-01,Health Canada,Canada,198,514.3,231
+2021-02-01,TGA,Australia,91,2119.3,18
 2021-03-01,EMA,European Union / EEA,0,,2
-2021-03-01,FDA,United States,4,2096.0,0
-2021-03-01,Health Canada,Canada,197,400.6,268
-2021-03-01,TGA,Australia,92,2089.9,16
+2021-03-01,FDA,United States,4,2097.0,0
+2021-03-01,Health Canada,Canada,197,400.7,268
+2021-03-01,TGA,Australia,92,2090.9,16
 2021-04-01,EMA,European Union / EEA,2,52.5,0
-2021-04-01,FDA,United States,1,2067.0,0
-2021-04-01,Health Canada,Canada,205,483.4,168
-2021-04-01,TGA,Australia,82,2057.7,26
+2021-04-01,FDA,United States,1,2068.0,0
+2021-04-01,Health Canada,Canada,205,483.6,168
+2021-04-01,TGA,Australia,82,2058.7,26
 2021-05-01,EMA,European Union / EEA,0,,1
-2021-05-01,FDA,United States,1,2043.0,0
-2021-05-01,Health Canada,Canada,175,313.3,175
-2021-05-01,TGA,Australia,102,2027.4,8
+2021-05-01,FDA,United States,1,2044.0,0
+2021-05-01,Health Canada,Canada,175,313.4,175
+2021-05-01,TGA,Australia,102,2028.4,8
 2021-06-01,EMA,European Union / EEA,0,,1
-2021-06-01,Health Canada,Canada,194,308.3,158
-2021-06-01,TGA,Australia,84,1978.5,23
+2021-06-01,Health Canada,Canada,194,308.4,158
+2021-06-01,TGA,Australia,84,1979.5,23
 2021-07-01,EMA,European Union / EEA,1,1785.0,0
-2021-07-01,Health Canada,Canada,166,438.5,170
-2021-07-01,TGA,Australia,78,1968.7,17
-2021-08-01,Health Canada,Canada,152,404.3,147
-2021-08-01,TGA,Australia,78,1940.7,14
+2021-07-01,Health Canada,Canada,166,438.7,170
+2021-07-01,TGA,Australia,78,1969.7,17
+2021-08-01,Health Canada,Canada,152,404.4,147
+2021-08-01,TGA,Australia,78,1941.7,14
 2021-09-01,EMA,European Union / EEA,1,1306.0,0
 2021-09-01,FDA,United States,1,1768.0,0
-2021-09-01,Health Canada,Canada,202,263.4,165
-2021-09-01,TGA,Australia,78,1908.1,15
-2021-10-01,Health Canada,Canada,175,346.4,177
-2021-10-01,TGA,Australia,89,1878.6,22
+2021-09-01,Health Canada,Canada,202,263.5,165
+2021-09-01,TGA,Australia,78,1909.1,15
+2021-10-01,Health Canada,Canada,175,346.5,177
+2021-10-01,TGA,Australia,89,1879.6,22
 2021-11-01,EMA,European Union / EEA,1,674.0,0
-2021-11-01,FDA,United States,12,1840.0,0
-2021-11-01,Health Canada,Canada,237,619.8,126
-2021-11-01,TGA,Australia,82,1848.2,13
-2021-12-01,FDA,United States,32,1816.4,0
-2021-12-01,Health Canada,Canada,200,230.3,175
-2021-12-01,TGA,Australia,64,1818.5,19
-2022-01-01,FDA,United States,7,1789.0,0
+2021-11-01,FDA,United States,12,1841.0,0
+2021-11-01,Health Canada,Canada,237,620.1,126
+2021-11-01,TGA,Australia,82,1849.2,13
+2021-12-01,FDA,United States,32,1817.4,0
+2021-12-01,Health Canada,Canada,200,230.4,175
+2021-12-01,TGA,Australia,64,1819.5,19
+2022-01-01,FDA,United States,7,1790.0,0
 2022-01-01,Health Canada,Canada,235,228.9,186
-2022-01-01,TGA,Australia,77,1784.2,10
-2022-02-01,FDA,United States,35,1757.0,0
-2022-02-01,Health Canada,Canada,195,314.5,157
-2022-02-01,TGA,Australia,59,1734.2,10
-2022-03-01,FDA,United States,14,1741.1,0
-2022-03-01,Health Canada,Canada,229,363.2,199
-2022-03-01,TGA,Australia,86,1728.7,19
+2022-01-01,TGA,Australia,77,1785.2,10
+2022-02-01,FDA,United States,35,1758.0,0
+2022-02-01,Health Canada,Canada,195,314.6,157
+2022-02-01,TGA,Australia,59,1735.1,10
+2022-03-01,FDA,United States,14,1742.1,0
+2022-03-01,Health Canada,Canada,229,363.4,199
+2022-03-01,TGA,Australia,86,1729.7,19
 2022-04-01,Health Canada,Canada,239,229.9,187
-2022-04-01,TGA,Australia,55,1697.8,14
-2022-05-01,EMA,European Union / EEA,1,1680.0,0
-2022-05-01,FDA,United States,4,1679.0,0
-2022-05-01,Health Canada,Canada,190,266.8,164
-2022-05-01,TGA,Australia,90,1665.5,8
-2022-06-01,FDA,United States,10,1624.2,0
-2022-06-01,Health Canada,Canada,273,273.3,210
-2022-06-01,TGA,Australia,69,1633.7,17
-2022-07-01,FDA,United States,2,1609.0,0
-2022-07-01,Health Canada,Canada,226,350.2,167
-2022-07-01,TGA,Australia,75,1604.9,11
+2022-04-01,TGA,Australia,55,1698.8,14
+2022-05-01,EMA,European Union / EEA,1,1681.0,0
+2022-05-01,FDA,United States,4,1680.0,0
+2022-05-01,Health Canada,Canada,190,266.9,164
+2022-05-01,TGA,Australia,90,1666.5,8
+2022-06-01,FDA,United States,10,1625.2,0
+2022-06-01,Health Canada,Canada,273,273.4,210
+2022-06-01,TGA,Australia,69,1634.7,17
+2022-07-01,FDA,United States,2,1610.0,0
+2022-07-01,Health Canada,Canada,226,350.4,167
+2022-07-01,TGA,Australia,75,1605.9,11
 2022-08-01,EMA,European Union / EEA,1,189.0,0
-2022-08-01,FDA,United States,6,1587.0,0
-2022-08-01,Health Canada,Canada,239,348.7,208
-2022-08-01,TGA,Australia,102,1575.0,20
+2022-08-01,FDA,United States,6,1588.0,0
+2022-08-01,Health Canada,Canada,239,348.8,208
+2022-08-01,TGA,Australia,102,1576.0,20
 2022-09-01,EMA,European Union / EEA,2,230.0,0
-2022-09-01,Health Canada,Canada,236,277.0,199
-2022-09-01,TGA,Australia,73,1521.5,11
+2022-09-01,Health Canada,Canada,236,277.1,199
+2022-09-01,TGA,Australia,73,1522.5,11
 2022-10-01,EMA,European Union / EEA,2,1086.0,0
-2022-10-01,FDA,United States,93,1514.6,0
-2022-10-01,Health Canada,Canada,271,205.5,174
-2022-10-01,TGA,Australia,78,1513.5,14
+2022-10-01,FDA,United States,93,1515.6,0
+2022-10-01,Health Canada,Canada,271,205.6,174
+2022-10-01,TGA,Australia,78,1514.5,14
 2022-11-01,EMA,European Union / EEA,0,,1
 2022-11-01,Health Canada,Canada,303,168.7,195
-2022-11-01,TGA,Australia,70,1482.5,20
-2022-12-01,Health Canada,Canada,307,176.1,261
-2022-12-01,TGA,Australia,76,1453.6,10
-2023-01-01,EMA,European Union / EEA,2,1205.5,0
-2023-01-01,FDA,United States,21,1418.0,0
-2023-01-01,Health Canada,Canada,291,156.6,322
-2023-01-01,TGA,Australia,65,1381.0,25
+2022-11-01,TGA,Australia,70,1483.5,20
+2022-12-01,Health Canada,Canada,307,176.2,261
+2022-12-01,TGA,Australia,76,1454.6,10
+2023-01-01,EMA,European Union / EEA,2,1206.0,0
+2023-01-01,FDA,United States,21,1419.0,0
+2023-01-01,Health Canada,Canada,291,156.7,322
+2023-01-01,TGA,Australia,65,1382.0,25
 2023-02-01,EMA,European Union / EEA,0,,1
-2023-02-01,FDA,United States,26,1391.0,0
+2023-02-01,FDA,United States,26,1392.0,0
 2023-02-01,Health Canada,Canada,255,153.1,252
-2023-02-01,TGA,Australia,81,1392.2,19
+2023-02-01,TGA,Australia,81,1393.2,19
 2023-03-01,EMA,European Union / EEA,1,930.0,0
-2023-03-01,FDA,United States,72,1346.2,0
+2023-03-01,FDA,United States,72,1346.7,0
 2023-03-01,Health Canada,Canada,209,208.9,248
-2023-03-01,TGA,Australia,98,1363.8,19
+2023-03-01,TGA,Australia,98,1364.8,19
 2023-04-01,EMA,European Union / EEA,1,1115.0,1
-2023-04-01,FDA,United States,45,1319.2,0
+2023-04-01,FDA,United States,45,1320.2,0
 2023-04-01,Health Canada,Canada,216,188.3,261
-2023-04-01,TGA,Australia,101,1329.4,22
+2023-04-01,TGA,Australia,101,1330.4,22
 2023-05-01,EMA,European Union / EEA,2,548.0,2
-2023-05-01,Health Canada,Canada,212,180.4,212
-2023-05-01,TGA,Australia,96,1302.8,17
+2023-05-01,Health Canada,Canada,212,180.5,212
+2023-05-01,TGA,Australia,96,1303.8,17
 2023-06-01,Health Canada,Canada,448,129.9,257
-2023-06-01,TGA,Australia,121,1270.3,32
+2023-06-01,TGA,Australia,121,1271.3,32
 2023-07-01,EMA,European Union / EEA,1,195.0,0
-2023-07-01,FDA,United States,141,1238.9,0
-2023-07-01,Health Canada,Canada,344,196.3,374
-2023-07-01,TGA,Australia,91,1238.1,16
-2023-08-01,EMA,European Union / EEA,5,1024.0,0
-2023-08-01,FDA,United States,1,1210.0,0
+2023-07-01,FDA,United States,141,1239.9,0
+2023-07-01,Health Canada,Canada,344,196.4,374
+2023-07-01,TGA,Australia,91,1239.1,16
+2023-08-01,EMA,European Union / EEA,5,1024.2,0
+2023-08-01,FDA,United States,1,1211.0,0
 2023-08-01,Health Canada,Canada,253,225.1,233
-2023-08-01,TGA,Australia,129,1207.6,14
+2023-08-01,TGA,Australia,129,1208.6,14
 2023-09-01,EMA,European Union / EEA,0,,1
-2023-09-01,FDA,United States,1,1174.0,0
-2023-09-01,Health Canada,Canada,219,230.8,233
-2023-09-01,TGA,Australia,90,1163.5,11
+2023-09-01,FDA,United States,1,1175.0,0
+2023-09-01,Health Canada,Canada,219,231.0,233
+2023-09-01,TGA,Australia,90,1164.4,11
 2023-10-01,EMA,European Union / EEA,0,,1
-2023-10-01,FDA,United States,2,1133.0,0
-2023-10-01,Health Canada,Canada,249,225.8,247
-2023-10-01,TGA,Australia,79,1146.6,17
+2023-10-01,FDA,United States,2,1134.0,0
+2023-10-01,Health Canada,Canada,249,225.9,247
+2023-10-01,TGA,Australia,79,1147.6,17
 2023-11-01,EMA,European Union / EEA,1,899.0,0
-2023-11-01,FDA,United States,23,1122.8,0
-2023-11-01,Health Canada,Canada,338,222.2,284
-2023-11-01,TGA,Australia,104,1088.9,23
-2023-12-01,EMA,European Union / EEA,2,942.0,1
-2023-12-01,FDA,United States,12,1081.2,0
-2023-12-01,Health Canada,Canada,250,188.2,213
-2023-12-01,TGA,Australia,89,1064.3,26
-2024-01-01,EMA,European Union / EEA,1,1055.0,1
-2024-01-01,FDA,United States,5,1049.0,0
-2024-01-01,Health Canada,Canada,348,230.3,265
-2024-01-01,TGA,Australia,82,1054.8,20
-2024-02-01,EMA,European Union / EEA,1,1018.0,0
-2024-02-01,Health Canada,Canada,246,185.7,254
-2024-02-01,TGA,Australia,68,1023.8,16
-2024-03-01,EMA,European Union / EEA,1,1001.0,0
-2024-03-01,Health Canada,Canada,239,153.8,279
-2024-03-01,TGA,Australia,101,978.2,19
-2024-04-01,EMA,European Union / EEA,1,952.0,0
-2024-04-01,Health Canada,Canada,266,183.3,279
-2024-04-01,TGA,Australia,88,965.6,26
-2024-05-01,Health Canada,Canada,226,244.5,260
-2024-05-01,TGA,Australia,82,935.0,24
-2024-06-01,EMA,European Union / EEA,2,827.0,0
-2024-06-01,Health Canada,Canada,235,263.9,187
-2024-06-01,TGA,Australia,73,902.4,23
-2024-07-01,EMA,European Union / EEA,2,666.0,0
+2023-11-01,FDA,United States,23,1123.8,0
+2023-11-01,Health Canada,Canada,338,222.3,284
+2023-11-01,TGA,Australia,104,1089.9,23
+2023-12-01,EMA,European Union / EEA,2,942.5,1
+2023-12-01,FDA,United States,12,1082.2,0
+2023-12-01,Health Canada,Canada,250,188.3,213
+2023-12-01,TGA,Australia,89,1065.3,26
+2024-01-01,EMA,European Union / EEA,1,1056.0,1
+2024-01-01,FDA,United States,5,1050.0,0
+2024-01-01,Health Canada,Canada,348,230.4,265
+2024-01-01,TGA,Australia,82,1055.8,20
+2024-02-01,EMA,European Union / EEA,1,1019.0,0
+2024-02-01,Health Canada,Canada,246,185.8,254
+2024-02-01,TGA,Australia,68,1024.8,16
+2024-03-01,EMA,European Union / EEA,1,1002.0,0
+2024-03-01,Health Canada,Canada,239,153.9,279
+2024-03-01,TGA,Australia,101,979.1,19
+2024-04-01,EMA,European Union / EEA,1,953.0,0
+2024-04-01,Health Canada,Canada,266,183.4,279
+2024-04-01,TGA,Australia,88,966.6,26
+2024-05-01,Health Canada,Canada,226,244.6,260
+2024-05-01,TGA,Australia,82,936.0,24
+2024-06-01,EMA,European Union / EEA,2,827.5,0
+2024-06-01,Health Canada,Canada,235,264.0,187
+2024-06-01,TGA,Australia,73,903.4,23
+2024-07-01,EMA,European Union / EEA,2,666.5,0
 2024-07-01,Health Canada,Canada,232,174.0,197
-2024-07-01,TGA,Australia,88,866.8,19
-2024-08-01,EMA,European Union / EEA,2,853.0,0
-2024-08-01,Health Canada,Canada,273,219.0,166
-2024-08-01,TGA,Australia,98,834.5,26
-2024-09-01,Health Canada,Canada,237,213.7,235
-2024-09-01,TGA,Australia,59,798.5,18
+2024-07-01,TGA,Australia,88,867.8,19
+2024-08-01,EMA,European Union / EEA,2,854.0,0
+2024-08-01,Health Canada,Canada,273,219.2,166
+2024-08-01,TGA,Australia,98,835.5,26
+2024-09-01,Health Canada,Canada,237,213.8,235
+2024-09-01,TGA,Australia,59,799.5,18
 2024-10-01,EMA,European Union / EEA,1,218.0,0
-2024-10-01,FDA,United States,4,787.0,0
-2024-10-01,Health Canada,Canada,266,154.9,228
-2024-10-01,TGA,Australia,108,776.7,16
-2024-11-01,FDA,United States,2,763.0,0
-2024-11-01,Health Canada,Canada,244,215.2,193
-2024-11-01,TGA,Australia,77,748.3,11
+2024-10-01,FDA,United States,4,788.0,0
+2024-10-01,Health Canada,Canada,266,155.0,228
+2024-10-01,TGA,Australia,108,777.7,16
+2024-11-01,FDA,United States,2,764.0,0
+2024-11-01,Health Canada,Canada,244,215.4,193
+2024-11-01,TGA,Australia,77,749.3,11
 2024-12-01,EMA,European Union / EEA,1,315.0,0
-2024-12-01,Health Canada,Canada,245,242.3,206
-2024-12-01,TGA,Australia,84,674.6,29
+2024-12-01,Health Canada,Canada,245,242.5,206
+2024-12-01,TGA,Australia,84,675.5,29
 2025-01-01,EMA,European Union / EEA,1,83.0,0
 2025-01-01,FDA,United States,2,580.0,0
-2025-01-01,Health Canada,Canada,224,174.1,216
-2025-01-01,TGA,Australia,97,688.2,22
-2025-02-01,FDA,United States,4,647.0,0
-2025-02-01,Health Canada,Canada,182,120.3,218
-2025-02-01,TGA,Australia,64,647.0,20
-2025-03-01,EMA,European Union / EEA,1,636.0,0
-2025-03-01,FDA,United States,1,644.0,0
-2025-03-01,Health Canada,Canada,211,197.1,221
-2025-03-01,TGA,Australia,83,629.7,10
-2025-04-01,EMA,European Union / EEA,2,565.5,2
-2025-04-01,Health Canada,Canada,242,241.8,228
-2025-04-01,TGA,Australia,99,600.1,20
-2025-05-01,EMA,European Union / EEA,3,575.0,0
-2025-05-01,FDA,United States,6,556.0,0
-2025-05-01,Health Canada,Canada,240,153.0,185
-2025-05-01,TGA,Australia,75,568.5,21
+2025-01-01,Health Canada,Canada,224,174.3,216
+2025-01-01,TGA,Australia,97,689.2,22
+2025-02-01,FDA,United States,4,648.0,0
+2025-02-01,Health Canada,Canada,182,120.4,218
+2025-02-01,TGA,Australia,64,648.0,20
+2025-03-01,EMA,European Union / EEA,1,637.0,0
+2025-03-01,FDA,United States,1,645.0,0
+2025-03-01,Health Canada,Canada,211,197.3,221
+2025-03-01,TGA,Australia,83,630.7,10
+2025-04-01,EMA,European Union / EEA,2,566.0,2
+2025-04-01,Health Canada,Canada,242,242.2,228
+2025-04-01,TGA,Australia,99,601.1,20
+2025-05-01,EMA,European Union / EEA,3,575.7,0
+2025-05-01,FDA,United States,6,557.0,0
+2025-05-01,Health Canada,Canada,240,153.1,185
+2025-05-01,TGA,Australia,75,569.5,21
 2025-06-01,EMA,European Union / EEA,1,316.0,2
-2025-06-01,Health Canada,Canada,225,158.2,203
-2025-06-01,TGA,Australia,93,540.2,19
-2025-07-01,Health Canada,Canada,225,142.6,247
-2025-07-01,TGA,Australia,79,508.8,11
-2025-08-01,EMA,European Union / EEA,2,357.0,0
-2025-08-01,Health Canada,Canada,238,211.2,200
-2025-08-01,TGA,Australia,63,478.0,12
+2025-06-01,Health Canada,Canada,225,158.3,203
+2025-06-01,TGA,Australia,93,541.2,19
+2025-07-01,Health Canada,Canada,225,142.8,247
+2025-07-01,TGA,Australia,79,509.8,11
+2025-08-01,EMA,European Union / EEA,2,357.5,0
+2025-08-01,Health Canada,Canada,238,211.6,200
+2025-08-01,TGA,Australia,63,479.0,12
 2025-09-01,EMA,European Union / EEA,0,,1
-2025-09-01,Health Canada,Canada,166,140.2,161
-2025-09-01,TGA,Australia,71,446.6,15
+2025-09-01,Health Canada,Canada,166,140.3,161
+2025-09-01,TGA,Australia,71,447.6,15
 2025-10-01,EMA,European Union / EEA,1,208.0,4
-2025-10-01,Health Canada,Canada,256,141.9,220
-2025-10-01,TGA,Australia,112,414.3,20
-2025-11-01,EMA,European Union / EEA,3,387.3,0
-2025-11-01,Health Canada,Canada,198,123.0,204
-2025-11-01,TGA,Australia,70,385.5,2
-2025-12-01,EMA,European Union / EEA,1,364.0,0
-2025-12-01,FDA,United States,18,357.3,0
-2025-12-01,Health Canada,Canada,221,162.8,181
-2025-12-01,TGA,Australia,96,361.1,0
+2025-10-01,Health Canada,Canada,256,142.1,220
+2025-10-01,TGA,Australia,112,415.3,20
+2025-11-01,EMA,European Union / EEA,3,388.3,0
+2025-11-01,Health Canada,Canada,198,123.2,204
+2025-11-01,TGA,Australia,70,386.5,2
+2025-12-01,EMA,European Union / EEA,1,365.0,0
+2025-12-01,FDA,United States,18,358.3,0
+2025-12-01,Health Canada,Canada,221,163.1,181
+2025-12-01,TGA,Australia,96,362.1,0
 2026-01-01,EMA,European Union / EEA,0,,1
-2026-01-01,FDA,United States,30,325.6,0
-2026-01-01,Health Canada,Canada,177,93.4,152
-2026-01-01,TGA,Australia,87,324.6,0
-2026-02-01,EMA,European Union / EEA,2,292.0,3
-2026-02-01,FDA,United States,28,288.9,0
-2026-02-01,Health Canada,Canada,212,109.6,158
-2026-02-01,TGA,Australia,104,294.0,0
-2026-03-01,EMA,European Union / EEA,1,259.0,0
-2026-03-01,FDA,United States,47,261.0,0
-2026-03-01,Health Canada,Canada,273,99.1,224
-2026-03-01,TGA,Australia,125,266.4,0
+2026-01-01,FDA,United States,30,326.6,0
+2026-01-01,Health Canada,Canada,177,93.5,152
+2026-01-01,TGA,Australia,87,325.6,0
+2026-02-01,EMA,European Union / EEA,2,293.0,3
+2026-02-01,FDA,United States,28,289.9,0
+2026-02-01,Health Canada,Canada,212,109.8,158
+2026-02-01,TGA,Australia,104,295.0,0
+2026-03-01,EMA,European Union / EEA,1,260.0,0
+2026-03-01,FDA,United States,47,262.0,0
+2026-03-01,Health Canada,Canada,273,99.3,224
+2026-03-01,TGA,Australia,125,267.4,0
 2026-04-01,EMA,European Union / EEA,0,,5
-2026-04-01,FDA,United States,33,232.7,0
-2026-04-01,Health Canada,Canada,183,93.1,237
-2026-04-01,TGA,Australia,117,235.2,0
+2026-04-01,FDA,United States,33,233.7,0
+2026-04-01,Health Canada,Canada,183,93.4,237
+2026-04-01,TGA,Australia,117,236.2,0
 2026-05-01,EMA,European Union / EEA,1,135.0,2
-2026-05-01,FDA,United States,25,208.3,0
-2026-05-01,Health Canada,Canada,192,105.2,171
-2026-05-01,TGA,Australia,105,205.7,0
-2026-06-01,EMA,European Union / EEA,2,150.0,1
-2026-06-01,FDA,United States,50,176.2,0
-2026-06-01,Health Canada,Canada,245,92.6,216
-2026-06-01,TGA,Australia,125,173.8,0
-2026-07-01,EMA,European Union / EEA,1,150.0,0
-2026-07-01,FDA,United States,36,137.0,1
-2026-07-01,Health Canada,Canada,203,84.2,175
-2026-07-01,TGA,Australia,113,142.8,0
-2026-08-01,EMA,European Union / EEA,1,102.0,0
-2026-08-01,FDA,United States,46,114.5,6
-2026-08-01,Health Canada,Canada,175,62.6,168
-2026-08-01,TGA,Australia,66,111.3,0
-2026-09-01,EMA,European Union / EEA,2,92.5,3
-2026-09-01,FDA,United States,17,86.8,12
-2026-09-01,Health Canada,Canada,221,70.6,203
-2026-09-01,TGA,Australia,84,83.9,0
-2026-10-01,FDA,United States,55,49.5,0
-2026-10-01,Health Canada,Canada,34,52.1,17
-2026-10-01,TGA,Australia,106,51.0,0
-2026-11-01,EMA,European Union / EEA,2,24.0,1
-2026-11-01,FDA,United States,19,21.9,40
-2026-11-01,Health Canada,Canada,16,16.2,1
-2026-11-01,TGA,Australia,92,23.8,0
+2026-05-01,FDA,United States,25,209.3,0
+2026-05-01,Health Canada,Canada,192,105.6,171
+2026-05-01,TGA,Australia,105,206.7,0
+2026-06-01,EMA,European Union / EEA,2,150.5,1
+2026-06-01,FDA,United States,50,177.2,0
+2026-06-01,Health Canada,Canada,245,93.0,216
+2026-06-01,TGA,Australia,124,174.8,0
+2026-07-01,EMA,European Union / EEA,1,151.0,0
+2026-07-01,FDA,United States,36,138.0,1
+2026-07-01,Health Canada,Canada,203,84.7,175
+2026-07-01,TGA,Australia,113,143.8,0
+2026-08-01,EMA,European Union / EEA,1,103.0,0
+2026-08-01,FDA,United States,46,115.5,6
+2026-08-01,Health Canada,Canada,175,63.1,168
+2026-08-01,TGA,Australia,65,112.4,0
+2026-09-01,EMA,European Union / EEA,2,93.5,3
+2026-09-01,FDA,United States,17,87.8,12
+2026-09-01,Health Canada,Canada,221,71.4,203
+2026-09-01,TGA,Australia,84,84.9,0
+2026-10-01,FDA,United States,55,50.5,0
+2026-10-01,Health Canada,Canada,34,53.1,17
+2026-10-01,TGA,Australia,105,51.9,0
+2026-11-01,EMA,European Union / EEA,2,25.0,1
+2026-11-01,FDA,United States,19,22.9,40
+2026-11-01,Health Canada,Canada,16,17.2,1
+2026-11-01,TGA,Australia,91,24.7,0
 2026-12-01,EMA,European Union / EEA,0,,1
-2026-12-01,FDA,United States,31,4.3,0
-2026-12-01,Health Canada,Canada,18,6.0,1
-2026-12-01,TGA,Australia,41,4.9,0
+2026-12-01,FDA,United States,31,5.3,0
+2026-12-01,Health Canada,Canada,18,7.0,1
+2026-12-01,TGA,Australia,49,5.3,0
 2027-01-01,Health Canada,Canada,15,,0
-2027-01-01,TGA,Australia,25,,0
+2027-01-01,TGA,Australia,23,,0
 2027-02-01,Health Canada,Canada,20,,0
-2027-02-01,TGA,Australia,9,,0
+2027-02-01,TGA,Australia,10,,0
 2027-03-01,EMA,European Union / EEA,1,,0
 2027-03-01,Health Canada,Canada,10,,1
-2027-03-01,TGA,Australia,12,,0
+2027-03-01,TGA,Australia,13,,0
 2027-04-01,Health Canada,Canada,17,,0
 2027-04-01,TGA,Australia,6,,0
 2027-05-01,Health Canada,Canada,2,,0
 2027-05-01,TGA,Australia,2,,0
 2027-06-01,Health Canada,Canada,4,,0
 2027-06-01,TGA,Australia,1,,0
+2027-07-01,EMA,European Union / EEA,1,,0
 2027-07-01,Health Canada,Canada,2,,0
 2027-08-01,Health Canada,Canada,1,,0
 2027-09-01,Health Canada,Canada,5,,0
